@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Atividade useEffect",
+    "slug": "atividade-useeffect",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light"
+  }
+}
